@@ -1,5 +1,13 @@
 [
   {
+    "title": "Count M365 Backup Objects with PowerShell",
+    "date": "2026-11-30",
+    "topic": "Azure",
+    "pdf": "pdfs/2026-11-30-count-m365-backup-objects-with-powershell.pdf",
+    "thumb": "",
+    "summary": "Use PowerShell to audit your protected data"
+  },
+  {
     "title": "Configure Microsoft 365 Backup 10-Year Recovery",
     "date": "2026-11-26",
     "topic": "Azure",
