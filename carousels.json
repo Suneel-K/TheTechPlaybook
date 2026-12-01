@@ -1,5 +1,13 @@
 [
   {
+    "title": "Configure Microsoft 365 with PowerShell Guide",
+    "date": "2026-12-01",
+    "topic": "Microsoft 365",
+    "pdf": "pdfs/2026-12-01-configure-microsoft-365-with-powershell-guide.pdf",
+    "thumb": "",
+    "summary": "Step by step guide version 30.14"
+  },
+  {
     "title": "Count M365 Backup Objects with PowerShell",
     "date": "2026-11-30",
     "topic": "Azure",
