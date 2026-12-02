@@ -1,5 +1,13 @@
 [
   {
+    "title": "Speed up Entra log retrieval with JSON batching",
+    "date": "2026-12-02",
+    "topic": "Azure",
+    "pdf": "pdfs/2026-12-02-speed-up-entra-log-retrieval-with-json-batching.pdf",
+    "thumb": "",
+    "summary": "Optimize your Microsoft Graph API queries"
+  },
+  {
     "title": "Configure Microsoft 365 with PowerShell Guide",
     "date": "2026-12-01",
     "topic": "Microsoft 365",
