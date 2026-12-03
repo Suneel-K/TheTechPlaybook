@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fix Windows 11 Boot Loops From PxHlpa64 sys",
+    "date": "2026-12-03",
+    "topic": "IT Tips",
+    "pdf": "pdfs/2026-12-03-fix-windows-11-boot-loops-from-pxhlpa64-sys.pdf",
+    "thumb": "",
+    "summary": "Recover your crashing system today"
+  },
+  {
     "title": "Speed up Entra log retrieval with JSON batching",
     "date": "2026-12-02",
     "topic": "Azure",
