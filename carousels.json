@@ -1,5 +1,13 @@
 [
   {
+    "title": "Audit Entra ID passkeys and AI agents via PowerShell",
+    "date": "2026-12-04",
+    "topic": "Azure",
+    "pdf": "pdfs/2026-12-04-audit-entra-id-passkeys-and-ai-agents-via-powershe.pdf",
+    "thumb": "",
+    "summary": "A practical guide for IT administrators"
+  },
+  {
     "title": "Fix Windows 11 Boot Loops From PxHlpa64 sys",
     "date": "2026-12-03",
     "topic": "IT Tips",
