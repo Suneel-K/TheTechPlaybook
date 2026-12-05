@@ -1,5 +1,13 @@
 [
   {
+    "title": "Configure Office Cloud Save Defaults via Group Policy",
+    "date": "2026-12-05",
+    "topic": "Active Directory",
+    "pdf": "pdfs/2026-12-05-configure-office-cloud-save-defaults-via-group-pol.pdf",
+    "thumb": "",
+    "summary": "Stop local file saving in your domain"
+  },
+  {
     "title": "Audit Entra ID passkeys and AI agents via PowerShell",
     "date": "2026-12-04",
     "topic": "Azure",
