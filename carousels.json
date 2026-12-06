@@ -1,5 +1,13 @@
 [
   {
+    "title": "Configure Office cloud save defaults with Intune",
+    "date": "2026-12-06",
+    "topic": "Azure",
+    "pdf": "pdfs/2026-12-06-configure-office-cloud-save-defaults-with-intune.pdf",
+    "thumb": "",
+    "summary": "Simplify cloud adoption for your users"
+  },
+  {
     "title": "Configure Office Cloud Save Defaults via Group Policy",
     "date": "2026-12-05",
     "topic": "Active Directory",
