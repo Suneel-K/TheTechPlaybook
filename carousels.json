@@ -1,5 +1,13 @@
 [
   {
+    "title": "Check Disk Space on Multiple Servers with PowerShell",
+    "date": "2026-12-08",
+    "topic": "Windows Server",
+    "pdf": "pdfs/2026-12-08-check-disk-space-on-multiple-servers-with-powershe.pdf",
+    "thumb": "",
+    "summary": "Stop logging into servers manually"
+  },
+  {
     "title": "Configure Office cloud save defaults with Intune",
     "date": "2026-12-06",
     "topic": "Azure",
