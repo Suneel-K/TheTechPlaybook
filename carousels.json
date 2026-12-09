@@ -1,5 +1,13 @@
 [
   {
+    "title": "Secure GitHub repos using gh secure in one pass",
+    "date": "2026-12-09",
+    "topic": "IT Tips",
+    "pdf": "pdfs/2026-12-09-secure-github-repos-using-gh-secure-in-one-pass.pdf",
+    "thumb": "",
+    "summary": "Automate repository security settings using the GitHub CLI"
+  },
+  {
     "title": "Check Disk Space on Multiple Servers with PowerShell",
     "date": "2026-12-08",
     "topic": "Windows Server",
