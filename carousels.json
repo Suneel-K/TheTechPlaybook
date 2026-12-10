@@ -1,5 +1,13 @@
 [
   {
+    "title": "Check Windows Server Uptime With PowerShell",
+    "date": "2026-12-10",
+    "topic": "Windows Server",
+    "pdf": "pdfs/2026-12-10-check-windows-server-uptime-with-powershell.pdf",
+    "thumb": "",
+    "summary": "Find the last reboot time instantly"
+  },
+  {
     "title": "Secure GitHub repos using gh secure in one pass",
     "date": "2026-12-09",
     "topic": "IT Tips",
