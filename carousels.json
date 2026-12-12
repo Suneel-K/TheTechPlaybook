@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fix Office Unlicensed Product Errors Via Registry",
+    "date": "2026-12-12",
+    "topic": "Microsoft 365",
+    "pdf": "pdfs/2026-12-12-fix-office-unlicensed-product-errors-via-registry.pdf",
+    "thumb": "",
+    "summary": "A practical registry workaround for IT admins"
+  },
+  {
     "title": "Fix Windows 11 KB5135566 Errors",
     "date": "2026-12-11",
     "topic": "IT Tips",
