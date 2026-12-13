@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fix Windows 11 Task Manager CPU Speed Bug",
+    "date": "2026-12-13",
+    "topic": "IT Tips",
+    "pdf": "pdfs/2026-12-13-fix-windows-11-task-manager-cpu-speed-bug.pdf",
+    "thumb": "",
+    "summary": "Restore accurate performance metrics instantly"
+  },
+  {
     "title": "Fix Office Unlicensed Product Errors Via Registry",
     "date": "2026-12-12",
     "topic": "Microsoft 365",
