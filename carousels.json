@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fix December Windows Update Failures Fast",
+    "date": "2026-12-14",
+    "topic": "Security",
+    "pdf": "pdfs/2026-12-14-fix-december-windows-update-failures-fast.pdf",
+    "thumb": "",
+    "summary": "Simple steps to resolve stuck updates"
+  },
+  {
     "title": "Fix Windows 11 Task Manager CPU Speed Bug",
     "date": "2026-12-13",
     "topic": "IT Tips",
