@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fix Windows 11 Freezes Without TPM 2.0",
+    "date": "2026-12-15",
+    "topic": "IT Tips",
+    "pdf": "pdfs/2026-12-15-fix-windows-11-freezes-without-tpm-2-0.pdf",
+    "thumb": "",
+    "summary": "Troubleshooting guide for IT administrators"
+  },
+  {
     "title": "Fix December Windows Update Failures Fast",
     "date": "2026-12-14",
     "topic": "Security",
