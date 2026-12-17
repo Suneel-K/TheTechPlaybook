@@ -1,5 +1,13 @@
 [
   {
+    "title": "Stop Active Exploitation of IIS2Bleed",
+    "date": "2026-12-17",
+    "topic": "Security",
+    "pdf": "pdfs/2026-12-17-stop-active-exploitation-of-iis2bleed.pdf",
+    "thumb": "",
+    "summary": "Protect your Windows Server infrastructure from active threats"
+  },
+  {
     "title": "Fix Windows 11 Freezes Without TPM 2.0",
     "date": "2026-12-15",
     "topic": "IT Tips",
