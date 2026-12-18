@@ -1,5 +1,13 @@
 [
   {
+    "title": "Sysmon 15.3 Rust Rewrite And Agentic AI Features",
+    "date": "2026-12-18",
+    "topic": "AI",
+    "pdf": "pdfs/2026-12-18-sysmon-15-3-rust-rewrite-and-agentic-ai-features.pdf",
+    "thumb": "",
+    "summary": "Major upgrade for Windows security administrators"
+  },
+  {
     "title": "Stop Active Exploitation of IIS2Bleed",
     "date": "2026-12-17",
     "topic": "Security",
