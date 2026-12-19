@@ -1,5 +1,13 @@
 [
   {
+    "title": "Investigate Barracuda ESG Zero-Day Indicators",
+    "date": "2026-12-19",
+    "topic": "Security",
+    "pdf": "pdfs/2026-12-19-investigate-barracuda-esg-zero-day-indicators.pdf",
+    "thumb": "",
+    "summary": "A practical guide for IT administrators"
+  },
+  {
     "title": "Sysmon 15.3 Rust Rewrite And Agentic AI Features",
     "date": "2026-12-18",
     "topic": "AI",
