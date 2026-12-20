@@ -1,5 +1,13 @@
 [
   {
+    "title": "Configure Intune maintenance windows and updates",
+    "date": "2026-12-20",
+    "topic": "Azure",
+    "pdf": "pdfs/2026-12-20-configure-intune-maintenance-windows-and-updates.pdf",
+    "thumb": "",
+    "summary": "Keep your endpoints secure and updated automatically"
+  },
+  {
     "title": "Investigate Barracuda ESG Zero-Day Indicators",
     "date": "2026-12-19",
     "topic": "Security",
