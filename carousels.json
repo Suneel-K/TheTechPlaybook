@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fix Windows Terminal CPU Spikes",
+    "date": "2026-12-22",
+    "topic": "IT Tips",
+    "pdf": "pdfs/2026-12-22-fix-windows-terminal-cpu-spikes.pdf",
+    "thumb": "",
+    "summary": "Step by step troubleshooting guide"
+  },
+  {
     "title": "Configure Intune maintenance windows and updates",
     "date": "2026-12-20",
     "topic": "Azure",
