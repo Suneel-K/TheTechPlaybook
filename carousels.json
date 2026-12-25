@@ -1,5 +1,13 @@
 [
   {
+    "title": "Secure Windows SMB Against Unpatched Flaws",
+    "date": "2026-12-25",
+    "topic": "IT Tips",
+    "pdf": "pdfs/2026-12-25-secure-windows-smb-against-unpatched-flaws.pdf",
+    "thumb": "",
+    "summary": "Step by step guide to protect unpatched servers"
+  },
+  {
     "title": "Mitigate Windows SMB Flaws Securely",
     "date": "2026-12-24",
     "topic": "Windows Server",
