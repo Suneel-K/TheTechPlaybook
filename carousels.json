@@ -1,5 +1,13 @@
 [
   {
+    "title": "Migrate Azure DevOps Pipelines to Managed Identities",
+    "date": "2026-12-26",
+    "topic": "Azure",
+    "pdf": "pdfs/2026-12-26-migrate-azure-devops-pipelines-to-managed-identiti.pdf",
+    "thumb": "",
+    "summary": "Move from personal access tokens to managed identities safely"
+  },
+  {
     "title": "Secure Windows SMB Against Unpatched Flaws",
     "date": "2026-12-25",
     "topic": "IT Tips",
