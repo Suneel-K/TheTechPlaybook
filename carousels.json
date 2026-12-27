@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fix Windows 11 Update Failures",
+    "date": "2026-12-27",
+    "topic": "IT Tips",
+    "pdf": "pdfs/2026-12-27-fix-windows-11-update-failures.pdf",
+    "thumb": "",
+    "summary": "Resolve stubborn installation errors quickly"
+  },
+  {
     "title": "Migrate Azure DevOps Pipelines to Managed Identities",
     "date": "2026-12-26",
     "topic": "Azure",
