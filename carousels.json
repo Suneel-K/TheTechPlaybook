@@ -1,5 +1,13 @@
 [
   {
+    "title": "Block Unsafe File Types in Microsoft Teams",
+    "date": "2026-12-29",
+    "topic": "Microsoft 365",
+    "pdf": "pdfs/2026-12-29-block-unsafe-file-types-in-microsoft-teams.pdf",
+    "thumb": "",
+    "summary": "A step by step guide for IT admins"
+  },
+  {
     "title": "Configure Copilot Connectors Step by Step",
     "date": "2026-12-28",
     "topic": "AI",
