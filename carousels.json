@@ -1,5 +1,13 @@
 [
   {
+    "title": "Fix Defender Bypass on iOS 17",
+    "date": "2026-12-30",
+    "topic": "Security",
+    "pdf": "pdfs/2026-12-30-fix-defender-bypass-on-ios-17.pdf",
+    "thumb": "",
+    "summary": "Step by step audit and remediation guide"
+  },
+  {
     "title": "Block Unsafe File Types in Microsoft Teams",
     "date": "2026-12-29",
     "topic": "Microsoft 365",
